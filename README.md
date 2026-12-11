@@ -8,12 +8,21 @@ Monorepo: **Flutter iOS-first app** + **FastAPI Cloud Run backend** for househol
 git remote add origin https://github.com/bleachevil/homestreet.git
 ```
 
-## Run app (iOS)
+## Run app in Xcode (easiest)
+
+```bash
+/Users/jeff/Projects/homelife/scripts/open_xcode.sh
+```
+
+In Xcode: scheme **Runner** → pick an **iPhone simulator** → **⌘R**.
+
+Details: [ios/XCODE.md](ios/XCODE.md)
+
+## Run app (Flutter CLI)
 
 ```bash
 export PATH="$HOME/flutter/bin:$PATH"
 flutter pub get
-# Point at local API or Cloud Run:
 flutter run -d ios --dart-define=API_BASE=http://127.0.0.1:8080
 ```
 

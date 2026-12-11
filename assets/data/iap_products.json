@@ -1,0 +1,8 @@
+{
+  "content_packs": [
+    {"id": "pack_season_winter", "titleKey": "iap_pack_winter", "priceUsd": 4.99, "type": "nonConsumable"},
+    {"id": "pack_nursery", "titleKey": "iap_pack_nursery", "priceUsd": 3.99, "type": "nonConsumable"},
+    {"id": "founder_lifetime", "titleKey": "iap_founder_lifetime", "priceUsd": 79.99, "type": "nonConsumable"}
+  ],
+  "phase1_note": "Configure matching product IDs in App Store Connect. No subscription SKUs in Phase 1."
+}

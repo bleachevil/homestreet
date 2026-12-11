@@ -1,0 +1,9 @@
+{
+  "templates": [
+    {"id": "dessert", "titleKey": "reward_dessert", "costCoins": 30, "band": "small"},
+    {"id": "music_dinner", "titleKey": "reward_music_dinner", "costCoins": 30, "band": "small"},
+    {"id": "screen_hour", "titleKey": "reward_screen_hour", "costCoins": 120, "band": "medium"},
+    {"id": "weekend_outing", "titleKey": "reward_weekend_outing", "costCoins": 120, "band": "medium"},
+    {"id": "yes_day", "titleKey": "reward_yes_day", "costCoins": 400, "band": "large"}
+  ]
+}

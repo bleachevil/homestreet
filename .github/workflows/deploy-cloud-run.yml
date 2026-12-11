@@ -1,0 +1,30 @@
+name: Deploy API to Cloud Run
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/**"
+      - ".github/workflows/deploy-cloud-run.yml"
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_SA_KEY }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - uses: google-github-actions/deploy-cloudrun@v2
+        with:
+          service: homestreet-api
+          region: us-east1
+          source: backend/
+          flags: --allow-unauthenticated --min-instances=1
+          env_vars: |-
+            AUTH_ALLOW_MOCK=false
+            APPLE_BUNDLE_ID=com.homelife.homelife
+          secrets: |-
+            JWT_SECRET=JWT_SECRET:latest

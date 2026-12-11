@@ -1,0 +1,21 @@
+{
+  "child_morning": [
+    {"id": "brush_teeth", "titleKey": "task_brush_teeth", "attribute": "body", "minutes": 2, "difficulty": "micro", "xp": 2, "coins": 2, "confirmation": "parent", "ageBands": ["child"]},
+    {"id": "make_bed", "titleKey": "task_make_bed", "attribute": "body", "minutes": 5, "difficulty": "easy", "xp": 4, "coins": 4, "confirmation": "parent", "ageBands": ["child"]},
+    {"id": "pack_bag", "titleKey": "task_pack_bag", "attribute": "mind", "minutes": 5, "difficulty": "easy", "xp": 4, "coins": 4, "confirmation": "parent", "ageBands": ["child"]}
+  ],
+  "child_after_school": [
+    {"id": "homework", "titleKey": "task_homework", "attribute": "mind", "minutes": 30, "difficulty": "hard", "xp": 45, "coins": 45, "confirmation": "parent", "manualConfirmDefault": true, "ageBands": ["child"]},
+    {"id": "read_book", "titleKey": "task_read_book", "attribute": "mind", "minutes": 15, "difficulty": "medium", "xp": 15, "coins": 15, "confirmation": "parent", "ageBands": ["child"]},
+    {"id": "tidy_room", "titleKey": "task_tidy_room", "attribute": "body", "minutes": 15, "difficulty": "medium", "xp": 15, "coins": 15, "confirmation": "parent", "ageBands": ["child"]}
+  ],
+  "adult_self_growth": [
+    {"id": "steps_baseline", "titleKey": "task_steps", "attribute": "body", "minutes": 0, "difficulty": "medium", "xp": 10, "coins": 10, "confirmation": "imported", "ageBands": ["adult"]},
+    {"id": "focus_timer", "titleKey": "task_focus", "attribute": "career", "minutes": 50, "difficulty": "medium", "xp": 50, "coins": 15, "confirmation": "self_report", "ageBands": ["adult"]},
+    {"id": "cook_dinner", "titleKey": "task_cook_dinner", "attribute": "body", "minutes": 40, "difficulty": "medium", "xp": 40, "coins": 40, "confirmation": "assigner", "ageBands": ["adult"]}
+  ],
+  "elder": [
+    {"id": "elder_walk", "titleKey": "task_elder_walk", "attribute": "body", "minutes": 20, "difficulty": "easy", "xp": 16, "coins": 16, "confirmation": "imported", "ageBands": ["elder"]},
+    {"id": "elder_story", "titleKey": "task_elder_story", "attribute": "social", "minutes": 10, "difficulty": "easy", "xp": 8, "coins": 8, "confirmation": "assigner", "ageBands": ["elder"]}
+  ]
+}

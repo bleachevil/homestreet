@@ -1,0 +1,21 @@
+{
+  "couple": [
+    {"id": "c1", "textKey": "random_couple_1", "minutes": 10, "attribute": "social"},
+    {"id": "c2", "textKey": "random_couple_2", "minutes": 45, "attribute": "body"}
+  ],
+  "family": [
+    {"id": "f1", "textKey": "random_family_1", "minutes": 30, "attribute": "mood"},
+    {"id": "f2", "textKey": "random_family_2", "minutes": 10, "attribute": "body"}
+  ],
+  "child": [
+    {"id": "ch1", "textKey": "random_child_1", "minutes": 5, "attribute": "mind"},
+    {"id": "ch2", "textKey": "random_child_2", "minutes": 15, "attribute": "mind"}
+  ],
+  "solo": [
+    {"id": "s1", "textKey": "random_solo_1", "minutes": 20, "attribute": "body"},
+    {"id": "s2", "textKey": "random_solo_2", "minutes": 5, "attribute": "mind"}
+  ],
+  "elder": [
+    {"id": "e1", "textKey": "random_elder_1", "minutes": 10, "attribute": "social"}
+  ]
+}

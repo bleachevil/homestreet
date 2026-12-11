@@ -1,0 +1,21 @@
+{
+  "consumables": [
+    {"id": "pet_snack", "titleKey": "shop_pet_snack", "price": 5, "tier": "consumable"},
+    {"id": "pet_bath", "titleKey": "shop_pet_bath", "price": 15, "tier": "consumable"},
+    {"id": "flower_seeds", "titleKey": "shop_flower_seeds", "price": 10, "tier": "consumable"}
+  ],
+  "durables": [
+    {"id": "sofa", "titleKey": "shop_sofa", "price": 150, "tier": "durable"},
+    {"id": "bookshelf", "titleKey": "shop_bookshelf", "price": 120, "tier": "durable"},
+    {"id": "career_chef", "titleKey": "outfit_chef", "price": 200, "tier": "durable"}
+  ],
+  "big_goals": [
+    {"id": "room_expansion", "titleKey": "shop_room_expansion", "price": 800, "tier": "big_goal"},
+    {"id": "piano", "titleKey": "shop_piano", "price": 900, "tier": "big_goal"}
+  ],
+  "sealed_cards": [
+    {"id": "card_standard", "titleKey": "shop_card_standard", "price": 10, "tier": "card"},
+    {"id": "card_silver", "titleKey": "shop_card_silver", "price": 30, "tier": "card"},
+    {"id": "card_gold", "titleKey": "shop_card_gold", "price": 100, "tier": "card"}
+  ]
+}
